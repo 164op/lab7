@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+}
+
+aside {
+    float: left;
+    width: 20%;
+    background-color: #B0C4DE;
+    padding: 20px;
+    color: white;
+    height: 750px;
+    border: 3px solid #8FA8C0;
+}
+
+.right-content {
+    float: left;
+    width: 79%;
+    margin-left: 1%;
+}
+
+header {
+    background-color: #87CEEB;
+    padding: 20px;
+    color: white;
+    font-size: 18px;
+    margin-bottom: 10px;
+    border: 3px solid #6BB5D8;
+    height: 70px;
+}
+
+nav {
+    background-color: #A8C5DD;
+    padding: 20px;
+    color: white;
+    margin-bottom: 10px;
+    border: 3px solid #8BA9C4;
+    height: 70px;
+}
+
+main {
+    background-color: #D3E3F0;
+    padding: 20px;
+    color: white;
+    height: 530px;
+    margin-bottom: 10px;
+    border: 3px solid #B5CEDD;
+}
+
+footer {
+    background-color: #87CEEB;
+    padding: 20px;
+    color: white;
+    border: 3px solid #6BB5D8;
+    height: 70px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.tabs {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tabs li {
+    display: inline-block;
+    background-color: #B5CEDD;
+    padding: 10px 20px;
+    margin-right: 5px;
+    cursor: pointer;
+    border: 2px solid #9AB5C9;
+}
+
+.tabs li.active {
+    background-color: #D3E3F0;
+    border: 2px solid #B5CEDD;
+}
